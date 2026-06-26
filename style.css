@@ -1,0 +1,230 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Inter, sans-serif;
+    }
+
+    body {
+        background: #F6F2FF;
+        transition: background-color .5s ease;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        animation: fadeUp .8s ease;
+    }
+
+    @keyframes fadeUp {
+        from {
+
+            opacity: 0;
+
+            transform: translateY(30px);
+
+        }
+
+        to {
+
+            opacity: 1;
+
+            transform: translateY(0);
+
+        }
+    }
+
+    #theme-toggle {
+        position: fixed;
+        top: 25px;
+        right: 25px;
+        width: 50px;
+        height: 50px;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        background: white;
+        color: #111;
+        font-size: 20px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+        transition: .3s;
+    }
+
+
+
+    #theme-toggle:hover {
+        transform: scale(1.08);
+    }
+    
+    body.dark {
+        background: #111;
+    }
+
+    body.dark .container {
+        background: linear-gradient(1deg,rgba(39, 7, 87, 1) 0%, rgba(41, 13, 87, 1) 38%, rgba(0, 0, 0, 1) 100%);
+    }
+
+    body.dark h1 {
+        color: white;
+    }
+
+    body.dark p {
+        color: #7a7a7a;
+    }
+
+    body.dark .socials a {
+        color: white;
+    }
+
+    body.dark .buttons a {
+        border: 2px solid #3a3a3a;
+        background: #000000;
+        
+        color: white;
+    }
+
+    body.dark .buttons a:hover {
+        background: white;
+        color: #111;
+    }
+
+    body.dark #theme-toggle {
+        background: #2d2d2d;
+        color: white;
+    }
+
+    h1,
+    p {
+        transition: color .5s ease;
+    }
+
+    .socials a {
+        transition: color .4s ease,
+            transform .3s ease;
+    }
+
+    .buttons a {
+        transition: background-color .4s ease,
+            color .4s ease,
+            border-color .4s ease,
+            transform .25s ease;
+    }
+
+    #theme-toggle {
+        transition: all .4s ease;
+    }
+
+    #theme-toggle i {
+        transition: transform .4s ease;
+    }
+
+    .container {
+        width: 390px;
+        
+        background: linear-gradient(180deg,rgba(255, 255, 255, 1) 0%, rgba(210, 189, 255, 1) 60%, rgb(129, 112, 206) 100%);
+
+        border-radius: 35px;
+        padding: 35px;
+        text-align: center;
+        box-shadow: 0 10px 35px rgba(96, 5, 187, 0.1);
+        transition: background-color .5s ease,
+            box-shadow .5s ease;
+
+    }
+
+    .profile {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 20px;
+        border: 1px solid #0f022c;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, .15);
+    }
+
+    body.dark .profile {
+        border: 1px solid #F6F2FF;
+
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        color: #777;
+        margin: 10px 0 30px;
+    }
+
+    .socials {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .socials a {
+        color: #111;
+        transition: .3s;
+    }
+
+    .socials a:hover {
+        transform: scale(1.15);
+    }
+
+    .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.buttons a {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 18px;
+    border-radius: 18px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    color: #111;
+    background: rgba(255,255,255,.22);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,.45);
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+
+    transition:
+        background .9s cubic-bezier(.22,1,.36,1),
+        color .9s cubic-bezier(.22,1,.36,1),
+        border-color .9s cubic-bezier(.22,1,.36,1),
+        transform .45s cubic-bezier(.22,1,.36,1),
+        box-shadow .9s cubic-bezier(.22,1,.36,1);
+
+}
+
+.buttons a:hover {
+
+    transform: translateY(-6px) scale(1.02);
+    background: rgba(255,255,255,.35);
+    border-color: rgba(255,255,255,.65);
+    box-shadow: 0 18px 35px rgba(0,0,0,.15);
+}
+
+body.dark .buttons a {
+    color: white;
+    background: rgba(30,41,59,.35);
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+body.dark .buttons a:hover {
+    background: rgba(255,255,255,.10);
+    border-color: rgba(255,255,255,.25);
+    color: white;
+}
