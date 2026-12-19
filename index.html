@@ -1,51 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>bunol.dev</title>
-
+    <meta name="description" content="Dev front-end, UX/UI e dados. Dicas, memes e carreira em tecnologia.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
-    <!-- icones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 </head>
-
 <body>
-    <button id="theme-toggle">
-        <i class="fa-solid fa-moon"></i>
-    </button>
-
-    <div class="container">
-
-        <img src="assets/profile.jpg" class="profile">
-
+    <button id="theme-toggle" aria-label="Alternar tema"><i class="fa-solid fa-sun"></i></button>
+    <main class="container">
+        <img src="assets/profile.jpg" class="profile" alt="Foto de perfil">
         <h1>@bunol.dev</h1>
-
-        <p> Front-End Developer • UX/UI • Data Analyst </p>
-
-        <div class="socials">
-            <a href="https://www.instagram.com/bunol.dev/" target="_blank" rel="noopener noreferrer"> <i
-                    class="fab fa-instagram"></i></a>
-
-            <a href="https://github.com/guiniwer" target="_blank" rel="noopener noreferrer"><i
-                    class="fab fa-github"></i></a>
-
-            <a href="https://www.linkedin.com/in/guiniwer-bunol/" target="_blank" rel="noopener noreferrer"><i
-                    class="fab fa-linkedin"></i></a>
-        </div>
-
+        <ul class="tags">
+            <li>Dados</li>
+            <li>UI/UX</li>
+            <li>Web Designer</li>
+            <li>Frontend</li>
+        </ul>
+        <!-- Card do último post: edite LATEST em script.js a cada post novo -->
+        <a class="latest" id="latest" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <small>Último post</small>
+            <strong id="latest-title"></strong>
+        </a>
         <div class="buttons">
-            <a href="#">Portfólio</a>
+            <a class="main" href="https://www.instagram.com/bunol.dev/" target="_blank" rel="noopener noreferrer">Seguir no Instagram</a>
             <a href="https://github.com/guiniwer" target="_blank" rel="noopener noreferrer">Projetos</a>
-            <a href="assets/curriculo.pdf" target="_blank" rel="noopener noreferrer"> Currículo</a>
+            <!-- TODO: colocar o link do portfólio e remover hidden -->
+            <a href="#" hidden>Portfólio</a>
+            <!-- Currículo escondido: remover hidden quando voltar a buscar vaga -->
+            <a hidden href="assets/curriculo.pdf" target="_blank" rel="noopener noreferrer">Currículo</a>
             <a href="https://wa.me/8185594481" target="_blank" rel="noopener noreferrer">Contato</a>
         </div>
-
-    </div>
+        <div class="socials">
+            <a href="https://www.instagram.com/bunol.dev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/guiniwer" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/guiniwer-bunol/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </main>
     <script src="script.js"></script>
-
 </body>
-
 </html>
